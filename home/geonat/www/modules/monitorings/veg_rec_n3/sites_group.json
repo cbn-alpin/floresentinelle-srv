@@ -2,22 +2,25 @@
   "id_field_name": "id_sites_group",
   "chained": true,
   "description_field_name": "sites_group_name",
-  "label": "site",
-  "label_list": "Sites",
-  "genre": "M",
-  "uuid_field_name": "uuid_sites_group",
   "map_label_field_name": "sites_group_name",
+  "label": "Modalité",
+  "label_list": "Modalités",
+  "genre": "F",
+  "uuid_field_name": "uuid_sites_group",
+  "geom_field_name": "geom",
+  "geometry_type": "Polygon",
   "display_properties": [
+    "study_area_name",
+    "area_name",
     "sites_group_name",
     "sites_group_code",
+    "simethis_code",
     "municipalities",
-    "coordinates_X",
-    "coordinates_Y",
+    "cd_hab",
     "id_nomenclature_incline_type",
     "id_nomenclature_exposition",
-    "cd_hab",
     "sites_group_description",
-    "simethis_code"
+    "quadrat_shape"
   ],
   "display_list": [
     "sites_group_name",
@@ -26,6 +29,25 @@
     "cd_hab"
   ],
   "specific": {
+    "study_area_name": {
+      "type_widget": "text",
+      "attribut_label": "Nom de la zone d'étude",
+      "required": true
+    },
+    "area_name": {
+      "type_widget": "text",
+      "attribut_label": "Nom du site",
+      "required": true
+    },
+    "sites_group_name": {
+      "type_widget": "text",
+      "attribut_label": "Nom de la modalité",
+      "required": true
+    },
+    "simethis_code": {
+      "type_widget": "number",
+      "attribut_label": "Numéro de relevé phyto Simethis"
+    },
     "municipalities": {
       "type_widget": "municipalities",
       "attribut_label": "Commune",
@@ -33,24 +55,6 @@
       "type_util": "area",
       "required": true,
       "title": "Veuillez saisir les principales communes concernées par l'aire"
-    },
-    "coordinates_X": {
-      "type_widget": "number",
-      "attribut_label": "Latitude du centroïde du site en coordonnées WGS84"
-    },
-    "coordinates_Y": {
-      "type_widget": "number",
-      "attribut_label": "Longitude du centroïde du site en coordonnées WGS84"
-    },
-    "id_nomenclature_incline_type": {
-      "type_widget": "nomenclature",
-      "attribut_label": "Pente",
-      "code_nomenclature_type": "INCLINE_TYPE",
-      "type_util": "nomenclature"
-    },
-    "sites_group_description": {
-      "type_widget": "textarea",
-      "attribut_label": "Historique du site"
     },
     "cd_hab": {
       "type_widget": "datalist",
@@ -66,18 +70,29 @@
         "search_name": ""
       }
     },
+    "id_nomenclature_incline_type": {
+      "type_widget": "nomenclature",
+      "attribut_label": "Pente",
+      "code_nomenclature_type": "INCLINE_TYPE",
+      "type_util": "nomenclature"
+    },
     "id_nomenclature_exposition": {
       "type_widget": "nomenclature",
       "attribut_label": "Exposition",
       "code_nomenclature_type": "EXPOSITION",
       "type_util": "nomenclature"
     },
+    "sites_group_description": {
+      "type_widget": "textarea",
+      "attribut_label": "Historique du site"
+    },
+    "quadrat_shape": {
+      "type_widget": "text",
+      "attribut_label": "Forme des quadrats",
+      "value": "0.5mx0.5m"
+    },
     "comments": {
       "hidden": true
-    },
-    "simethis_code": {
-      "type_widget": "number",
-      "attribut_label": "Numéro de relevé phyto Simethis"
     }
   }
 }

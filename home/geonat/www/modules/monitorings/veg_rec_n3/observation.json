@@ -1,8 +1,9 @@
 {
   "id_field_name": "id_observation",
   "description_field_name": "cd_nom",
+  "map_label_field_name": "cd_nom",
   "chained": true,
-  "label": "observation",
+  "label": "Observation",
   "label_list": "Observations",
   "genre": "F",
   "redirect_to_parent": true,
@@ -28,7 +29,8 @@
     },
     "coverage": {
       "type_widget": "radio",
-      "attribut_label": "Recouvrement de l'espèce (Braun-Blanquet)",
+      "attribut_label": "Recouvrement de l'espèce",
+      "definition": "Braun-Blanquet",
       "value": null,
       "values": [
         {

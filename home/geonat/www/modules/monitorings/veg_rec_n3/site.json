@@ -2,22 +2,21 @@
   "chained": true,
   "id_field_name": "id_base_site",
   "description_field_name": "base_site_name",
-  "label": "quadrat",
-  "label_list": "Modalités - Quadrats",
+  "map_label_field_name": "base_site_name",
+  "label": "Quadrat",
+  "label_list": "Quadrats",
   "genre": "M",
   "geom_field_name": "geom",
   "uuid_field_name": "uuid_base_site",
-  "geometry_type": "Point",
-  "map_label_field_name": "base_site_name",
+  "geometry_type": [
+    "Point"
+  ],
   "display_properties": [
     "id_sites_group",
     "base_site_name",
     "base_site_code",
-    "base_site_description",
-    "coordinates_X",
-    "coordinates_Y",
-    "surface",
-    "restoration_techniques"
+    "restoration_techniques",
+    "comment"
   ],
   "display_list": [
     "base_site_name",
@@ -25,8 +24,8 @@
   ],
   "specific": {
     "id_sites_group": {
+      "attribut_label": "Modalités",
       "type_widget": "datalist",
-      "attribut_label": "Site",
       "type_util": "sites_group",
       "keyValue": "id_sites_group",
       "keyLabel": "sites_group_name",
@@ -34,48 +33,39 @@
       "application": "GeoNature",
       "required": true,
       "hidden": false,
-      "definition": "Liste des sites pour ce protocole."
+      "definition": "Liste des modalités pour ce protocole"
     },
-    "base_site_description": {
+    "base_site_name": {
+      "attribut_label": "Nom du quadrat",
+      "required": true
+    },
+    "base_site_code": {
+      "attribut_label": "Code du quadrat",
+      "required": true
+    },
+    "restoration_techniques": {
+      "attribut_label": "Techniques de restauration",
+      "type_widget": "nomenclature",
+      "code_nomenclature_type": "TECH_RESTAURATION"
+    },
+    "comment": {
       "type_widget": "textarea",
       "attribut_label": "Commentaire"
     },
-    "id_nomenclature_type_site": {
-      "attribut_label": "Type site",
-      "type_util": "nomenclature",
-      "value": {
-        "code_nomenclature_type": "TYPE_SITE",
-        "cd_nomenclature": "HAB"
-      },
-      "hidden": true
-    },
-    "base_site_code": {
-      "required": true
+    "base_site_description": {
+      "hidden": true,
+      "required": false
     },
     "id_inventor": {
       "hidden": true,
       "required": false
     },
     "first_use_date": {
-      "hidden": true,
-      "required": false
+      "hidden": true
     },
-    "coordinates_X": {
-      "type_widget": "number",
-      "attribut_label": "Latitude du centroïde du site en coordonnées WGS84"
-    },
-    "coordinates_Y": {
-      "type_widget": "number",
-      "attribut_label": "Longitude du centroïde du site en coordonnées WGS84"
-    },
-    "surface": {
-      "type_widget": "number",
-      "attribut_label": "Surface (m2)"
-    },
-    "restoration_techniques" : {
-      "attribut_label":"Techniques de restauration",
-      "type_widget": "nomenclature",
-      "code_nomenclature_type":"TECH_RESTAURATION"
+    "types_site": {
+      "required": false,
+      "hidden": true
     }
   }
 }

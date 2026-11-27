@@ -1,6 +1,7 @@
 {
-    "module_label":"Végétation - Recouvrement",
-    "module_desc":"Module de suivi des végétations selon leur recouvrement (niveau 3)",
+    "module_code": "veg_rec_n3",
+    "module_desc": "Module de suivi des végétations selon leur recouvrement (niveau 3)",
+    "module_label": "Végétation - Recouvrement",
     "map_label_field_name": "sites_group_name",
     "export_csv": [
         {
@@ -9,5 +10,4 @@
             "method": "observations"
         }
     ]
-    }
-
+}
