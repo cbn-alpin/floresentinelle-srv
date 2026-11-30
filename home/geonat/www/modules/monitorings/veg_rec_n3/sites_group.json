@@ -53,6 +53,7 @@
       "attribut_label": "Commune",
       "value_field_name": "id_area",
       "type_util": "area",
+      "multiple": true,
       "required": true,
       "title": "Veuillez saisir les principales communes concernées par l'aire"
     },
